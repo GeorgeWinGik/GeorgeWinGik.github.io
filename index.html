@@ -7,299 +7,302 @@
 <meta name="description" content="Профессия логиста ВЭД за ≈15 недель: живые онлайн-лекции, практика на реальных документах и помощь с трудоустройством. Можно без опыта.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
- --v1:#6c3ce0;--v2:#8b4cf0;--v3:#a873f5;--vl:#efe8ff;--vll:#f6f2ff;
- --ink:#1d1630;--text:#3a3350;--muted:#7a7390;--card:#fff;--line:#ece6fa;
- --blue:#2f8cff;--teal:#3cc9d8;--r:28px;
-}
+:root{--bg:#f1f0ec;--dark:#2a2a2a;--ink:#1b1b1b;--muted:#6f6f6a;--line:#cfcdc6;--lime:#b6f36a;--amber:#d9782a}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Manrope,Arial,sans-serif;color:var(--text);background:var(--vll);font-size:17px;line-height:1.5}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter Tight",Arial,sans-serif;font-size:17px;line-height:1.35;letter-spacing:-.005em}
 a{color:inherit;text-decoration:none}
 p{margin:0}
-h1,h2,h3{margin:0;color:var(--ink);font-weight:600;letter-spacing:-.01em;line-height:1.15}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.02em;line-height:1.08}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.kick{display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:22px}
+.kick::before{content:"";width:7px;height:7px;background:currentColor}
+h2{font-size:clamp(32px,3.6vw,48px)}
+.btn{display:inline-flex;align-items:center;gap:14px;background:var(--dark);color:#fff;border-radius:999px;padding:6px 6px 6px 20px;font-size:14px}
+.btn i{width:32px;height:32px;border-radius:50%;background:var(--lime);color:var(--ink);display:flex;align-items:center;justify-content:center;font-style:normal}
+
+/* nav */
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-size:24px;font-weight:600;letter-spacing:-.03em}
+.menu{display:flex;gap:4px;background:var(--dark);border-radius:999px;padding:5px}
+.menu a{color:#fff;font-size:13px;padding:7px 16px;border-radius:999px}
+.menu a.on{background:var(--lime);color:var(--ink)}
 
 /* hero */
-.hero{background:radial-gradient(120% 90% at 50% 0%,#9b5cf6 0%,#7b45ea 45%,#6a3bdc 100%);color:#fff;position:relative;overflow:hidden;padding-bottom:0}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px;position:relative;z-index:5}
-.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;color:#fff}
-.logo i{width:24px;height:24px;border-radius:50%;background:conic-gradient(from 200deg,#fff 0 60%,rgba(255,255,255,.35) 60% 100%);display:inline-block}
-.links{display:flex;gap:28px;font-size:14px;font-weight:600}
-.links a{opacity:.92}.links a:hover{opacity:1}
-.navbtn{display:flex;gap:10px;align-items:center}
-.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:700;font-size:14px;padding:11px 20px;transition:transform .15s,box-shadow .15s}
-.pill:hover{transform:translateY(-1px)}
-.pill-w{background:#fff;color:var(--v1)}
-.pill-o{color:#fff;border:1.5px solid rgba(255,255,255,.55)}
-.hero h1{color:#fff;text-align:center;font-size:clamp(34px,4.2vw,52px);margin-top:44px}
-.sub{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:22px}
-.sub span{font-size:19px;opacity:.95}
-.sub b{width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:center;font-weight:500}
-.hero .ctas{display:flex;justify-content:center;gap:12px;margin-top:26px}
-.hero .ctas .pill{font-size:16px;padding:15px 28px}
+.hero{position:relative;border-radius:22px;overflow:hidden;min-height:560px;background:radial-gradient(90% 120% at 85% 10%,#f0a24a 0%,#d9782a 40%,#b8581a 100%);display:flex;align-items:flex-end;padding:44px}
+.bub{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 30%,rgba(255,240,210,.95) 0,rgba(240,170,90,.55) 22%,rgba(160,80,20,.35) 60%,rgba(120,50,10,.15) 100%);box-shadow:inset -6px -10px 18px rgba(90,35,5,.35),0 8px 18px rgba(90,35,5,.18)}
+.hero h1{position:relative;font-size:clamp(40px,4.6vw,64px);max-width:640px;color:#1d1408}
+.hero .side{position:absolute;right:44px;bottom:44px;max-width:420px;display:grid;gap:18px;color:#2a1906;font-size:17px}
+.hero .side .btn{justify-self:start}
 
-.stage{position:relative;height:420px;margin-top:46px}
-.ball{position:absolute;border-radius:50%}
-.b1{width:250px;height:250px;left:120px;top:120px;background:radial-gradient(circle at 32% 28%,#f2d9ff 0,#c18cff 18%,#8c4df0 48%,#5a26b8 80%);box-shadow:0 30px 60px rgba(40,10,100,.35)}
-.b2{width:120px;height:120px;right:330px;top:20px;background:radial-gradient(circle at 35% 30%,#bff4ff 0,#5cc8ff 30%,#1f78e6 70%,#1450b0 100%);box-shadow:0 20px 40px rgba(10,40,120,.35)}
-.b3{width:70px;height:70px;right:120px;top:250px;background:radial-gradient(circle at 35% 30%,#fff 0,#ffd2f4 20%,#e06bd8 60%,#a43bb3 100%)}
-.b4{width:46px;height:46px;left:70px;top:40px;background:radial-gradient(circle at 35% 30%,#d8fff9 0,#5be0d0 40%,#13a6a0 100%)}
-.phone{position:absolute;left:50%;transform:translateX(-62%);top:0;width:300px;height:470px;background:#fff;border-radius:34px;padding:22px 20px;color:var(--ink);box-shadow:0 0 0 10px rgba(255,255,255,.28),0 40px 80px rgba(30,0,90,.35)}
-.phone .top{display:flex;justify-content:space-between;font-weight:700;font-size:15px;margin-bottom:14px}
-.phone .ttl{font-weight:700;font-size:17px;margin-bottom:14px}
-.lbl{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:12px 0 6px}
-.row{display:flex;align-items:center;gap:10px;font-size:14px;padding:9px 12px;border-radius:12px;background:var(--vll);margin-bottom:6px}
-.ck{width:20px;height:20px;border-radius:50%;flex:0 0 20px;display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff;background:var(--blue)}
-.ck.off{background:#fff;border:1.5px solid #cfc7e6}
-.ck.go{background:#f3a73c}
-.float{position:absolute;background:#fff;border-radius:24px;color:var(--ink);box-shadow:0 0 0 8px rgba(255,255,255,.25),0 30px 60px rgba(30,0,90,.3)}
-.f1{right:150px;top:150px;width:290px;padding:18px 20px}
-.f1 h4{margin:0 0 10px;font-size:15px}
-.chip{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:#e5f7ea;color:#1e8a44}
-.f1 .doc{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
-.f1 .doc:first-of-type{border-top:0}
-.f1 .doc i{width:30px;height:36px;border-radius:6px;background:linear-gradient(160deg,#e9e1ff,#cbb8ff);flex:0 0 30px}
-.f2{left:40px;top:290px;padding:12px 14px;display:flex;gap:6px}
-.f2 span{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:var(--muted)}
-.f2 span.on{background:var(--blue);color:#fff}
-.f3{right:60px;top:40px;width:70px;height:70px;border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:30px;background:linear-gradient(160deg,#fff,#ece4ff)}
-.sheet{position:absolute;left:0;right:0;bottom:0;height:64px;background:var(--vll);border-radius:48px 48px 0 0;z-index:4}
+/* dark */
+.dark{background:var(--dark);color:#f1f0ec;padding:90px 0}
+.dark .kick{color:#cfcdc6}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.lead{font-size:18px;max-width:520px;color:#e2e0da}
+.orbwrap{display:flex;justify-content:center;align-items:center;min-height:320px}
+.orb{width:260px;height:260px;border-radius:50%;position:relative;background:radial-gradient(circle at 50% 70%,#8a3d12 0,#5b2a10 45%,#2d1708 75%);box-shadow:inset 0 18px 30px rgba(255,190,120,.35),inset 0 -20px 40px rgba(0,0,0,.6),0 30px 60px rgba(0,0,0,.45)}
+.orb::before{content:"";position:absolute;inset:12px 30px auto;height:90px;border-radius:50%;background:radial-gradient(ellipse at 50% 30%,rgba(255,225,180,.55),transparent 70%)}
+.orb::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 60%,rgba(255,200,130,.5) 0 2px,transparent 3px),radial-gradient(circle at 60% 45%,rgba(255,200,130,.5) 0 3px,transparent 4px),radial-gradient(circle at 45% 75%,rgba(255,200,130,.45) 0 2px,transparent 3px),radial-gradient(circle at 70% 70%,rgba(255,200,130,.45) 0 2px,transparent 3px),radial-gradient(circle at 38% 40%,rgba(255,200,130,.4) 0 1.5px,transparent 2.5px)}
+.formula{display:grid;gap:10px;font-size:28px}
+.formula .it{display:flex;align-items:center;gap:18px}
+.formula svg{width:40px;height:40px;stroke:#f1f0ec;fill:none;stroke-width:1.3}
+.formula .op{color:var(--lime);font-size:26px;padding-left:52px;line-height:1}
+.formula .res{font-size:30px}
 
-/* sections */
-section{padding:72px 0}
-h2{text-align:center;font-size:clamp(28px,3vw,38px);margin-bottom:40px}
-.grid{display:grid;gap:18px}
-.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
-.card{background:var(--card);border-radius:var(--r);padding:30px;box-shadow:0 10px 30px rgba(108,60,224,.06)}
-.ico{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:22px;margin:0 auto 18px}
-.who .card{text-align:center}
-.who h3{font-size:20px;margin-bottom:10px}
-.who p{color:var(--muted);font-size:15px}
-.who .fit{display:inline-block;margin-top:16px;font-size:13px;font-weight:700;color:var(--v1);background:var(--vl);padding:6px 12px;border-radius:999px}
+/* light program */
+.light{padding:90px 0}
+.light .sub{font-size:18px;max-width:900px;margin-top:22px;color:#3a3a36}
+.prog{display:grid;grid-template-columns:420px 1fr;gap:80px;margin-top:56px;align-items:center}
+.acc{border-left:2px solid var(--line)}
+.acc .st{padding:16px 18px;display:grid;grid-template-columns:28px 1fr;gap:10px;font-size:20px;cursor:pointer}
+.acc .n{width:22px;height:22px;border:1px solid #888;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;margin-top:3px}
+.acc .st small{display:none;grid-column:2;font-size:13px;line-height:1.4;margin-top:6px}
+.acc .st.on{background:var(--lime);margin-left:8px}
+.acc .st.on .n{background:var(--ink);color:#fff;border-color:var(--ink)}
+.acc .st.on small{display:block}
+.illu{background:#8a8a86;border-radius:4px;height:380px;position:relative;overflow:hidden}
+.illu svg{position:absolute;inset:0;width:100%;height:100%}
 
-.steps .card{text-align:center;background:linear-gradient(180deg,#ece3ff 0%,#fff 55%);display:flex;flex-direction:column;align-items:center}
-.stepn{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.orb{width:84px;height:84px;border-radius:50%;margin:20px 0}
-.o1{background:radial-gradient(circle at 35% 30%,#d6f6ff 0,#56b7ff 35%,#5b3ce0 75%)}
-.o2{background:radial-gradient(circle at 35% 30%,#ffe0fb 0,#c27bff 35%,#6c3ce0 80%)}
-.o3{background:radial-gradient(circle at 35% 30%,#d4fff5 0,#3cc9d8 35%,#2a6fd6 80%)}
-.steps h3{font-size:19px;margin-bottom:8px}
-.steps p{color:var(--muted);font-size:15px}
-.steps .pill{margin-top:auto;width:100%;background:var(--vl);color:var(--v1);padding:12px}
-.steps .card>p{margin-bottom:22px}
+/* dark 2 */
+.checks{display:grid;gap:0;max-width:420px}
+.checks .c{padding:16px 0;border-bottom:1px solid #6a6a66;display:grid;grid-template-columns:30px 1fr;gap:8px;font-size:20px}
+.checks .c svg{width:20px;height:20px;stroke:#bdbdb7;fill:none;stroke-width:1.4;margin-top:3px}
+.checks .c small{display:block;grid-column:2;font-size:13px;color:#cfcdc6;margin-top:6px;line-height:1.4}
+.checks .bar{height:2px;background:#6a6a66;position:relative;margin-top:-1px}
+.checks .bar::before{content:"";position:absolute;left:0;top:0;height:2px;width:30%;background:var(--lime)}
+.story{border-radius:16px;min-height:380px;background:radial-gradient(90% 120% at 80% 0%,#f0a24a 0%,#c4621f 50%,#7a3610 100%);padding:40px;display:flex;flex-direction:column;justify-content:space-between;color:#1d1408;position:relative;overflow:hidden}
+.story .big{font-size:clamp(40px,4.4vw,60px);letter-spacing:-.03em;line-height:1.02}
+.story p{font-size:17px;max-width:420px}
 
-.trust{grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(150px,auto)}
-.trust .card{display:flex;flex-direction:column;gap:8px}
-.t-sm{text-align:center;justify-content:center;align-items:center}
-.t-sm b{font-size:18px;color:var(--ink)}
-.t-sm p{font-size:14px;color:var(--muted)}
-.t-big{grid-column:span 2;grid-row:span 2;background:radial-gradient(120% 100% at 50% 0%,#9b5cf6,#6a3bdc);color:#fff;text-align:center;justify-content:center;position:relative;overflow:hidden}
-.t-big .num{font-size:96px;font-weight:600;line-height:1;letter-spacing:-.03em}
-.t-big .cap{font-size:18px;opacity:.95}
-.t-big p.s{opacity:.85;font-size:15px;max-width:380px;margin:10px auto 0}
-.t-big .ball{opacity:.9}
-.t-wide{grid-column:span 2;background:linear-gradient(120deg,#efe7ff,#fff 70%);position:relative;overflow:hidden}
-.t-wide h3{font-size:19px}
-.t-wide ul{margin:8px 0 0;padding-left:18px;font-size:15px;color:var(--text);display:grid;gap:4px}
-.t-full{grid-column:span 4;min-height:170px;background:linear-gradient(100deg,#f2ecff 0%,#e4d6ff 60%,#cdb3ff 100%);position:relative;overflow:hidden;justify-content:center}
-.t-full .big{font-size:44px;font-weight:700;color:var(--v1);line-height:1}
-.t-full p{font-size:17px;max-width:560px}
+/* stories */
+.center{text-align:center}
+.center .kick{justify-content:center}
+.center h2{font-size:clamp(34px,3.8vw,52px)}
+.center .sub{margin:22px auto 0;max-width:620px;font-size:15px}
+.tree{position:relative;width:640px;margin:56px auto 0;min-height:560px}
+.tree::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1.5px;background:#555}
+.oc{position:absolute;width:290px;border:1px solid #9e9c95;border-radius:8px;padding:20px;text-align:left;background:var(--bg)}
+.oc svg{width:46px;height:46px;stroke:#555;fill:none;stroke-width:1.2;margin-bottom:22px}
+.oc b{display:block;font-weight:500;font-size:19px;margin-bottom:6px}
+.oc p{font-size:14px;color:#3a3a36;line-height:1.4}
+.oc.l{right:calc(50% + 14px)}.oc.r{left:calc(50% + 14px)}
 
-.case h3{font-size:24px}
-.case .q{display:inline-block;font-size:13px;font-weight:700;background:var(--vl);color:var(--v1);padding:6px 12px;border-radius:999px;margin-bottom:14px}
-.ba{display:flex;align-items:center;gap:14px;margin:16px 0;padding:14px 16px;background:var(--vll);border-radius:18px}
-.ba small{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.ba b{color:var(--ink);font-size:15px}
-.ba .a b{color:var(--v1)}
-.ba em{font-style:normal;color:var(--v2);font-size:22px}
-.case p.t{font-size:15px;color:var(--text)}
+/* prices */
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:46px}
+.plan{border:1px solid #9e9c95;border-radius:10px;padding:24px;display:flex;flex-direction:column;gap:12px;min-height:330px}
+.plan .tag{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.plan h3{font-size:24px}
+.plan ul{margin:0;padding-left:16px;font-size:14px;display:grid;gap:4px;color:#3a3a36}
+.plan .price{margin-top:auto;font-size:34px;letter-spacing:-.03em}
+.plan .btn{align-self:flex-start}
+.plan.on{background:var(--lime);border-color:var(--lime)}
+.plan.on .tag{color:var(--ink)}
 
-.plan{display:flex;flex-direction:column;gap:10px}
-.plan .tag{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--v2)}
-.plan h3{font-size:19px}
-.plan ul{margin:0;padding-left:18px;font-size:14px;color:var(--muted);display:grid;gap:4px}
-.plan .price{margin-top:auto;padding-top:12px;font-size:28px;font-weight:700;color:var(--ink)}
-.plan .pill{background:var(--vl);color:var(--v1);padding:12px}
-.plan.best{background:radial-gradient(120% 100% at 50% 0%,#9b5cf6,#6a3bdc);color:#efe7ff}
-.plan.best h3,.plan.best .price{color:#fff}
-.plan.best .tag{color:#fff;opacity:.85}
-.plan.best ul{color:#e6dcff}
-.plan.best .pill{background:#fff;color:var(--v1)}
-
-.faq{max-width:900px;margin:0 auto}
-details{background:#fff;border-radius:22px;padding:22px 26px;margin-bottom:12px;box-shadow:0 10px 30px rgba(108,60,224,.05)}
-summary{list-style:none;cursor:pointer;font-weight:600;font-size:17px;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:16px}
+/* faq */
+.faq{max-width:900px;margin:40px auto 0;text-align:left}
+details{border-bottom:1px solid #6a6a66;padding:20px 0}
+summary{list-style:none;cursor:pointer;font-size:22px;display:flex;justify-content:space-between;gap:20px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";flex:0 0 28px;height:28px;border-radius:50%;background:var(--vl);color:var(--v1);display:flex;align-items:center;justify-content:center;font-size:18px}
+summary::after{content:"+";color:var(--lime);font-size:26px;line-height:1}
 details[open] summary::after{content:"−"}
-details p{margin-top:12px;color:var(--text)}
+details p{margin-top:12px;color:#cfcdc6;font-size:16px;max-width:700px}
 
-.final{background:radial-gradient(120% 120% at 50% 0%,#9b5cf6,#6a3bdc);border-radius:36px;color:#fff;text-align:center;padding:60px 30px;position:relative;overflow:hidden}
-.final h2{color:#fff;margin-bottom:14px}
-.final p{max-width:560px;margin:0 auto 26px;opacity:.92}
-.final .pill{font-size:16px;padding:15px 28px}
-.word{background:#fff;color:var(--v1);border-radius:8px;padding:0 8px;font-weight:800}
+/* modes */
+.modes{width:420px;height:420px;border-radius:50%;overflow:hidden;margin:56px auto 0;display:grid;grid-template-columns:1fr 1fr}
+.modes div{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-size:16px}
+.modes svg{width:56px;height:56px;fill:none;stroke-width:1.3}
+.m1{background:#3a3a36;color:#f1f0ec;stroke:#f1f0ec}.m1 svg{stroke:#f1f0ec}
+.m2{background:radial-gradient(circle at 30% 30%,#f0a24a,#c4621f);color:#1d1408}.m2 svg{stroke:#1d1408}
+.m3{background:var(--lime)}.m3 svg{stroke:var(--ink)}
+.m4{background:#1f1f1f;color:#f1f0ec}.m4 svg{stroke:#f1f0ec}
+.cta{display:flex;justify-content:center;margin-top:40px}
 
-footer{padding:50px 0 60px;font-size:14px;color:var(--muted)}
-.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer{padding:70px 0 50px;font-size:14px;color:var(--muted)}
+.fg{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:30px}
 footer .logo{color:var(--ink)}
-footer .logo i{background:conic-gradient(from 200deg,var(--v2) 0 60%,var(--teal) 60% 100%)}
-footer h5{margin:0 0 10px;font-size:12px;font-weight:600;color:var(--muted)}
-footer a{display:block;color:var(--ink);margin-bottom:6px}
+footer a{color:var(--ink);margin-left:20px}
 
 .sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none}
-.sticky a{display:flex;justify-content:center;background:var(--v1);color:#fff;border-radius:999px;padding:16px;font-weight:700;box-shadow:0 10px 30px rgba(60,20,140,.35)}
+.sticky .btn{width:100%;justify-content:space-between}
 
-@media(max-width:960px){.links{display:none}.g4,.trust{grid-template-columns:repeat(2,1fr)}.t-big,.t-wide,.t-full{grid-column:span 2}.stage{transform:scale(.8);transform-origin:top center}}
-@media(max-width:700px){.g3,.g2,.g4,.trust{grid-template-columns:1fr}.t-big,.t-wide,.t-full{grid-column:auto;grid-row:auto}.stage{height:330px;transform:scale(.62)}.f2,.f3,.b4,.f1{display:none}.phone{transform:translateX(-50%)}.b1{left:-40px;top:140px}.b2{right:-30px;top:60px}.b3{right:-10px;top:300px}.navbtn .pill-o{display:none}.sticky{display:block}.fgrid{grid-template-columns:1fr}.t-big .num{font-size:72px}}
+@media(max-width:900px){.menu{display:none}.cols,.prog{grid-template-columns:1fr;gap:40px}.hero{min-height:620px;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:24px}.hero .side{position:relative;right:auto;bottom:auto}.plans{grid-template-columns:1fr 1fr}.tree{width:100%;min-height:auto}.tree::before{display:none}.oc{position:relative;width:auto;left:auto!important;right:auto!important;top:auto!important;margin-bottom:12px}}
+@media(max-width:600px){.wrap{padding:0 18px}.hero{padding:26px}.plans{grid-template-columns:1fr}.modes{width:300px;height:300px}.nav .btn{display:none}.sticky{display:block}.formula{font-size:22px}.formula .res{font-size:24px}}
 </style>
 </head>
 <body>
 
-<header class="hero" id="top">
- <div class="wrap nav">
-  <a class="logo" href="#top"><i></i>NetGeo</a>
-  <nav class="links"><a href="#who">Для кого</a><a href="#start">Как начать</a><a href="#trust">Обо мне</a><a href="#cases">Истории</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a></nav>
-  <div class="navbtn"><a class="pill pill-w" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Написать</a><a class="pill pill-o" href="https://t.me/NetGeo_W" target="_blank" rel="noopener">Канал</a></div>
- </div>
- <div class="wrap">
+<div class="wrap">
+ <header class="nav">
+  <a class="logo" href="#top">NetGeo</a>
+  <nav class="menu"><a href="#diff">Подход</a><a class="on" href="#program">Программа</a><a href="#me">Обо мне</a><a href="#stories">Истории</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a></nav>
+  <a class="btn" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Написать <i>→</i></a>
+ </header>
+
+ <section class="hero" id="top">
+  <span class="bub" style="width:22px;height:22px;left:24%;top:8%"></span>
+  <span class="bub" style="width:56px;height:56px;left:47%;top:30%"></span>
+  <span class="bub" style="width:16px;height:16px;left:36%;top:44%"></span>
+  <span class="bub" style="width:30px;height:30px;left:18%;top:72%"></span>
+  <span class="bub" style="width:74px;height:74px;right:6%;top:-20px"></span>
+  <span class="bub" style="width:12px;height:12px;right:28%;top:22%"></span>
+  <span class="bub" style="width:20px;height:20px;left:62%;top:58%"></span>
+  <span class="bub" style="width:10px;height:10px;left:8%;top:30%"></span>
   <h1>Профессия логиста ВЭД — с нуля до первой работы</h1>
-  <div class="sub"><span>Живые онлайн-лекции, практика и помощь с трудоустройством</span></div>
-  <div class="ctas"><a class="pill pill-w" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Бесплатная консультация</a><a class="pill pill-o" href="#prices">Форматы и цены</a></div>
-  <div class="stage">
-   <div class="ball b4"></div>
-   <div class="ball b1"></div>
-   <div class="float f2"><span>Пн</span><span>Вт</span><span class="on">Ср</span><span>Чт</span><span>Пт</span></div>
-   <div class="phone">
-    <div class="top"><span>←</span><span>Моя поставка</span><span>⋮</span></div>
-    <div class="ttl">Груз из Китая — Москва</div>
-    <div class="lbl">Этапы</div>
-    <div class="row"><span class="ck">✓</span>Поставщик найден</div>
-    <div class="row"><span class="ck">✓</span>Оплата поставщику</div>
-    <div class="row"><span class="ck go">●</span>Перевозка — в пути</div>
-    <div class="row"><span class="ck off"></span>Растаможка</div>
-    <div class="row"><span class="ck off"></span>Доставка до склада</div>
-   </div>
-   <div class="ball b2"></div>
-   <div class="float f1">
-    <h4>Домашнее задание · Занятие 4</h4>
-    <div class="doc"><i></i><div>Инвойс<br><span class="chip">Проверено</span></div></div>
-    <div class="doc"><i></i><div>Упаковочный лист<br><span class="chip">Проверено</span></div></div>
-   </div>
-   <div class="float f3">📦</div>
-   <div class="ball b3"></div>
+  <div class="side">
+   <p>Живые онлайн-лекции с наставником, практика на реальных документах и помощь с поиском работы.</p>
+   <p>Около 15 недель, одно занятие в неделю. Профессия, с которой можно работать удалённо из любой точки мира.</p>
+   <a class="btn" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Бесплатная консультация <i>→</i></a>
   </div>
- </div>
- <div class="sheet"></div>
-</header>
+ </section>
+</div>
 
-<main>
-<section id="who">
+<section class="dark" id="diff" style="margin-top:0">
  <div class="wrap">
-  <h2>Кому подойдёт обучение</h2>
-  <div class="grid g3 who">
-   <div class="card"><div class="ico" style="background:#fde8f3">🎯</div><h3>Нет опыта</h3><p>Хочу сменить профессию — начинаем с нуля: от того, как устроена поставка, до первых собеседований.</p><span class="fit">Полное сопровождение</span></div>
-   <div class="card"><div class="ico" style="background:#e6f4ff">🚚</div><h3>Уже рядом с логистикой</h3><p>Закрываем пробелы в теории и сразу переходим к практике с документами и поставщиками.</p><span class="fit">Теория или группа</span></div>
-   <div class="card"><div class="ico" style="background:#e4fbf6">🌍</div><h3>Хочу на удалёнку</h3><p>Груз в Китае, клиент в Москве, а вы — где удобно. Логистика ВЭД отлично работает удалённо.</p><span class="fit">Любой формат</span></div>
-  </div>
- </div>
-</section>
-
-<section id="start">
- <div class="wrap">
-  <h2>Как начать</h2>
-  <div class="grid g3 steps">
-   <div class="card"><span class="stepn">Шаг 1</span><div class="orb o1"></div><h3>Напишите «логист» в Telegram</h3><p>Расскажите, чем сейчас занимаетесь</p><a class="pill" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Написать</a></div>
-   <div class="card"><span class="stepn">Шаг 2</span><div class="orb o2"></div><h3>Бесплатная консультация</h3><p>Разберём ваш опыт и цель и подберём формат</p><a class="pill" href="#prices">Смотреть форматы</a></div>
-   <div class="card"><span class="stepn">Шаг 3</span><div class="orb o3"></div><h3>Учимся раз в неделю</h3><p>10 лекций по часу, практика, а потом — поиск работы</p></div>
-  </div>
- </div>
-</section>
-
-<section id="trust">
- <div class="wrap">
-  <h2>Почему мне доверяют</h2>
-  <div class="grid trust">
-   <div class="card t-sm"><div class="ico" style="background:var(--vl)">🎓</div><b>Таможенная академия</b><p>Учился в Российской таможенной академии и работаю по специальности</p></div>
-   <div class="card t-sm"><div class="ico" style="background:var(--vl)">🔁</div><b>Door-to-door</b><p>Поставщик, оплата, перевозка, растаможка и сертификация</p></div>
-   <div class="card t-big">
-    <div class="ball" style="width:160px;height:160px;left:-50px;bottom:-50px;background:radial-gradient(circle at 35% 30%,#e9d6ff,#a873f5 40%,#5a26b8)"></div>
-    <div class="ball" style="width:70px;height:70px;right:40px;top:40px;background:radial-gradient(circle at 35% 30%,#bff4ff,#5cc8ff 35%,#1f78e6)"></div>
-    <div class="num">10 лет</div>
-    <div class="cap">в логистике и ВЭД</div>
-    <p class="s">Суперфуды, оборудование для фитнес-клубов, IT-техника, а сейчас — роботы из Китая</p>
+  <span class="kick">Подход</span>
+  <h2>Профессия, которая работает из любой точки мира</h2>
+  <div class="cols" style="margin-top:44px">
+   <div>
+    <p class="lead">Учу тому, чем занимаюсь каждый день уже 10 лет: от поиска поставщика до растаможки и сертификации. Без воды — на реальных документах и задачах.</p>
+    <div class="orbwrap"><div class="orb"></div></div>
    </div>
-   <div class="card t-wide">
-    <h3>Чем помогаю кроме лекций</h3>
-    <ul><li>Резюме и сопроводительные письма</li><li>Разбор каждого собеседования</li><li>В полном сопровождении — 2 недели помощи на новой работе</li><li>Работаю удалённо из разных стран — покажу, как это устроено</li></ul>
-   </div>
-   <div class="card t-full">
-    <div class="ball" style="width:200px;height:200px;right:120px;top:-30px;background:radial-gradient(circle at 35% 30%,#f2d9ff,#b07cff 30%,#7a3fe6 65%,#4c1fa6)"></div>
-    <div class="ball" style="width:90px;height:90px;right:300px;bottom:-20px;background:radial-gradient(circle at 35% 30%,#c9fbff,#46c6e0 40%,#1f6fd6)"></div>
-    <div class="big">35 тыс. ₽ вместо ≈2 млн ₽</div>
-    <p>Во столько обошлась сертификация боулинга: решение нашёл, пока груз был в пути</p>
+   <div>
+    <p class="lead" style="margin-bottom:40px">Это обучение с наставником:<br>не записи курса, а живые занятия раз в неделю.</p>
+    <div class="formula">
+     <div class="it"><svg viewBox="0 0 40 40"><path d="M8 10h24v20H8z"/><path d="M8 15h24M14 21h12M14 25h8"/></svg>Теория</div>
+     <div class="op">+</div>
+     <div class="it"><svg viewBox="0 0 40 40"><path d="M12 6h12l6 6v22H12z"/><path d="M24 6v6h6M16 20h10M16 25h10M16 30h6"/></svg>Практика на документах</div>
+     <div class="op">+</div>
+     <div class="it"><svg viewBox="0 0 40 40"><circle cx="18" cy="18" r="9"/><path d="M25 25l8 8"/></svg>Поиск работы</div>
+     <div class="op">=</div>
+     <div class="it res"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15"/><path d="M13 20l5 5 9-10"/></svg>Первая работа<br>логистом ВЭД</div>
+    </div>
    </div>
   </div>
  </div>
 </section>
 
-<section id="cases">
+<section class="light" id="program">
  <div class="wrap">
-  <h2>Истории учениц</h2>
-  <div class="grid g2">
-   <div class="card case"><span class="q">«У меня нет опыта в логистике»</span><h3>Марго</h3><div class="ba"><div><small>До</small><b>Сомелье в ресторане</b></div><em>→</em><div class="a"><small>После</small><b>Логист на удалёнке</b></div></div><p class="t">Моя первая ученица. Освоила профессию примерно за 2 месяца, с моей поддержкой нашла первую работу — теперь работает удалённо и путешествует.</p></div>
-   <div class="card case"><span class="q">«А вдруг первая работа не сложится?»</span><h3>Нина</h3><div class="ba"><div><small>До</small><b>Первая работа не сложилась</b></div><em>→</em><div class="a"><small>После</small><b>Новая работа за 2,5–3 недели</b></div></div><p class="t">Мы снова подключились к поиску: наработанный профиль на HeadHunter и отрепетированные собеседования быстро дали новый оффер.</p></div>
+  <span class="kick">Программа</span>
+  <h2>Как проходит обучение</h2>
+  <p class="sub">10 лекций в среднем по часу. Если тема не далась — берём ещё час на неё же. Лучше заложить около 15 занятий, по одному в неделю: чаще — легко закопаться в домашке, реже — материал забывается.</p>
+  <div class="prog">
+   <div class="acc">
+    <div class="st"><span class="n">1</span><span>Живые онлайн-лекции<small>Как устроена поставка: транспорт, документы, таможня, оплата поставщику.</small></span></div>
+    <div class="st"><span class="n">2</span><span>Домашние задания и практика<small>Документы, общение с поставщиками, а в конце — своя поставка от начала до конца.</small></span></div>
+    <div class="st on"><span class="n">3</span><span>Поиск работы<small>Резюме, сопроводительные, отклики и разбор каждого собеседования — в форматах с трудоустройством.</small></span></div>
+    <div class="st"><span class="n">4</span><span>Первые недели на новом месте<small>В полном сопровождении ещё 2 недели помогаю уже на работе.</small></span></div>
+   </div>
+   <div class="illu">
+    <svg viewBox="0 0 600 380" fill="none" stroke="#f1f0ec" stroke-width="1.2">
+     <g stroke="#f1f0ec">
+      <path d="M120 150 L120 40 L150 40 L150 150"/><path d="M120 40 L300 40 L300 52 L120 52"/><path d="M135 40 L135 20 M135 20 L280 40"/><path d="M250 52 L250 95"/><rect x="232" y="95" width="36" height="14"/>
+      <circle cx="430" cy="70" r="14"/><path d="M430 46v-8M430 102v-8M406 70h-8M462 70h-8M413 53l-6-6M453 93l-6-6M447 53l6-6M407 93l6-6"/>
+     </g>
+     <g transform="translate(150 150)" stroke="#f1f0ec">
+      <path d="M0 60 L320 60 L300 110 L30 110 Z"/>
+      <g stroke="#e8e6e0">
+       <rect x="40" y="10" width="70" height="25"/><rect x="40" y="35" width="70" height="25"/><rect x="110" y="35" width="70" height="25"/><rect x="180" y="35" width="70" height="25"/><rect x="110" y="10" width="70" height="25"/><rect x="250" y="35" width="50" height="25"/>
+       <path d="M50 10v25M60 10v25M70 10v25M80 10v25M90 10v25M100 10v25M120 35v25M130 35v25M140 35v25M150 35v25M160 35v25M170 35v25"/>
+      </g>
+     </g>
+     <path d="M20 330 C150 300 250 360 380 320 S560 300 590 280" stroke="#d8d6d0" stroke-dasharray="6 6"/>
+     <circle cx="20" cy="330" r="5" fill="#b6f36a" stroke="none"/><circle cx="590" cy="280" r="5" fill="#b6f36a" stroke="none"/>
+     <text x="30" y="355" fill="#f1f0ec" stroke="none" font-size="13" font-family="Inter Tight, Arial">Китай</text>
+     <text x="540" y="305" fill="#f1f0ec" stroke="none" font-size="13" font-family="Inter Tight, Arial">Москва</text>
+    </svg>
+   </div>
   </div>
  </div>
 </section>
 
-<section id="prices">
+<section class="dark" id="me">
  <div class="wrap">
-  <h2>Форматы и цены</h2>
-  <div class="grid g4">
-   <div class="card plan"><span class="tag">До 4 человек</span><h3>Групповой</h3><ul><li>Лекции с практикой в группе</li><li>Только теория</li></ul><p class="price">40 000 ₽</p><a class="pill" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Записаться</a></div>
-   <div class="card plan"><span class="tag">Один на один</span><h3>Индивидуально: теория</h3><ul><li>Лекции лично со мной</li><li>В вашем темпе</li></ul><p class="price">65 000 ₽</p><a class="pill" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Записаться</a></div>
-   <div class="card plan"><span class="tag">Теория + работа</span><h3>Теория + трудоустройство</h3><ul><li>Индивидуальные лекции</li><li>Резюме и сопроводительные</li><li>Разбор первых 10 собеседований</li></ul><p class="price">80 000 ₽</p><a class="pill" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Записаться</a></div>
-   <div class="card plan best"><span class="tag">Для старта с нуля</span><h3>Полное сопровождение</h3><ul><li>Всё из предыдущего формата</li><li>Веду до выхода на работу</li><li>2 недели помогаю на новом месте</li></ul><p class="price">120 000 ₽</p><a class="pill" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Записаться</a></div>
+  <span class="kick">Обо мне</span>
+  <h2>Наставник, который сам возит грузы</h2>
+  <div class="cols" style="margin-top:50px;align-items:center">
+   <div class="checks">
+    <div class="c"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.5"/><path d="M6 10l3 3 5-6"/></svg><span>10 лет в логистике и ВЭД</span></div>
+    <div class="c"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.5"/><path d="M6 10l3 3 5-6"/></svg><span>Российская таможенная академия</span></div>
+    <div class="c" style="border-bottom:0"><svg viewBox="0 0 20 20" style="stroke:#f1f0ec"><circle cx="10" cy="10" r="8.5"/><path d="M6 10l3 3 5-6"/></svg><span>Полный цикл door-to-door<small>Поставщик, оплата, перевозка, растаможка и сертификация. Суперфуды, оборудование для фитнес-клубов, IT-техника, сейчас — роботы из Китая.</small></span></div>
+    <div class="bar"></div>
+   </div>
+   <div class="story">
+    <span class="bub" style="width:60px;height:60px;right:40px;top:30px"></span>
+    <span class="bub" style="width:18px;height:18px;right:140px;top:110px"></span>
+    <span class="kick" style="color:#1d1408">История из практики</span>
+    <div>
+     <div class="big">35 тыс. ₽<br>вместо ≈2 млн ₽</div>
+     <p style="margin-top:16px">Во столько обошлась сертификация боулинга: решение нашёл, пока груз был в пути.</p>
+    </div>
+   </div>
   </div>
  </div>
 </section>
 
-<section id="faq">
- <div class="wrap faq">
-  <h2>Ответы на частые вопросы</h2>
-  <details><summary>Нужен ли опыт в логистике?</summary><p>Нет. Программа построена с нуля — моя первая ученица пришла из ресторанной сферы.</p></details>
-  <details><summary>Сколько времени это займёт?</summary><p>Одно занятие в неделю, около часа, плюс домашнее задание. Всего лучше заложить около 15 занятий.</p></details>
-  <details><summary>Почему раз в неделю, а не чаще?</summary><p>Чаще — легко закопаться в домашних заданиях. Реже — материал начинает забываться.</p></details>
-  <details><summary>Что, если тема не далась?</summary><p>Берём ещё час на ту же лекцию и разбираем её ещё раз, пока не станет понятно.</p></details>
-  <details><summary>Можно учиться из другой страны?</summary><p>Да. Все занятия проходят онлайн, а сама профессия позволяет работать удалённо.</p></details>
- </div>
-</section>
-
-<section style="padding-top:20px">
+<section class="light center" id="stories">
  <div class="wrap">
-  <div class="final">
-   <div class="ball" style="width:180px;height:180px;left:-40px;top:-40px;background:radial-gradient(circle at 35% 30%,#e9d6ff,#a873f5 40%,#5a26b8);opacity:.8"></div>
-   <div class="ball" style="width:80px;height:80px;right:60px;bottom:30px;background:radial-gradient(circle at 35% 30%,#bff4ff,#5cc8ff 35%,#1f78e6)"></div>
-   <h2>Начните с бесплатной консультации</h2>
-   <p>Напишите в Telegram слово <span class="word">логист</span> — подскажу, с чего начать именно вам.</p>
-   <a class="pill pill-w" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Написать в Telegram</a>
+  <span class="kick">Истории учениц</span>
+  <h2>Одна профессия.<br>Разные пути.</h2>
+  <p class="sub">Обе ученицы, которые дошли до конца поиска, нашли работу примерно за 1,5 месяца.</p>
+  <div class="tree">
+   <div class="oc l" style="top:60px"><svg viewBox="0 0 46 46"><circle cx="23" cy="16" r="8"/><path d="M8 40c2-9 8-13 15-13s13 4 15 13"/></svg><b>Марго</b><p>Сомелье в ресторане → логист на удалёнке. Освоила профессию примерно за 2 месяца, теперь работает удалённо и путешествует.</p></div>
+   <div class="oc r" style="top:200px"><svg viewBox="0 0 46 46"><circle cx="23" cy="16" r="8"/><path d="M8 40c2-9 8-13 15-13s13 4 15 13"/></svg><b>Нина</b><p>Первая работа не сложилась → новая за 2,5–3 недели. Помогли наработанный профиль на HeadHunter и отрепетированные собеседования.</p></div>
+   <div class="oc l" style="top:360px"><svg viewBox="0 0 46 46"><path d="M23 5l15 6v11c0 10-7 16-15 19C15 38 8 32 8 22V11z"/><path d="M16 23l5 5 9-10"/></svg><b>«А если не получится?»</b><p>Если тема не далась, берём ещё час и разбираем снова. В форматах с трудоустройством — резюме, отклики и разбор каждого собеседования.</p></div>
   </div>
  </div>
 </section>
-</main>
+
+<section class="light" id="prices" style="padding-top:20px">
+ <div class="wrap">
+  <span class="kick">Форматы и цены</span>
+  <h2>Четыре формата — под ваш опыт и цель</h2>
+  <div class="plans">
+   <div class="plan"><span class="tag">До 4 человек</span><h3>Групповой</h3><ul><li>Лекции с практикой в группе</li><li>Только теория</li></ul><p class="price">40 000 ₽</p><a class="btn" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Записаться <i>→</i></a></div>
+   <div class="plan"><span class="tag">Один на один</span><h3>Индивидуально: теория</h3><ul><li>Лекции лично со мной</li><li>В вашем темпе</li></ul><p class="price">65 000 ₽</p><a class="btn" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Записаться <i>→</i></a></div>
+   <div class="plan"><span class="tag">Теория + работа</span><h3>Теория + трудоустройство</h3><ul><li>Индивидуальные лекции</li><li>Резюме и сопроводительные</li><li>Разбор первых 10 собеседований</li></ul><p class="price">80 000 ₽</p><a class="btn" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Записаться <i>→</i></a></div>
+   <div class="plan on"><span class="tag">Для старта с нуля</span><h3>Полное сопровождение</h3><ul><li>Всё из предыдущего формата</li><li>Веду до выхода на работу</li><li>2 недели помогаю на новом месте</li></ul><p class="price">120 000 ₽</p><a class="btn" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Записаться <i>→</i></a></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark center" id="faq">
+ <div class="wrap">
+  <span class="kick">Вопросы</span>
+  <h2>Частые вопросы</h2>
+  <div class="faq">
+   <details><summary>Нужен ли опыт в логистике?</summary><p>Нет. Программа построена с нуля — моя первая ученица пришла из ресторанной сферы.</p></details>
+   <details><summary>Сколько времени это займёт?</summary><p>Одно занятие в неделю, около часа, плюс домашнее задание. Всего лучше заложить около 15 занятий.</p></details>
+   <details><summary>Что, если тема не далась?</summary><p>Берём ещё час на ту же лекцию и разбираем её ещё раз, пока не станет понятно.</p></details>
+   <details><summary>Можно учиться из другой страны?</summary><p>Да. Все занятия проходят онлайн, а сама профессия позволяет работать удалённо.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="light center">
+ <div class="wrap">
+  <span class="kick">Любой вид транспорта</span>
+  <h2>Авиа, море, ж/д и авто —<br>разберём все</h2>
+  <div class="modes">
+   <div class="m1"><svg viewBox="0 0 56 56"><path d="M6 32l20-4 10-18c2-3 6-2 5 2l-5 16 14 3-2 5-14-1-9 11h-5l3-12-15-1z"/></svg>Авиа</div>
+   <div class="m2"><svg viewBox="0 0 56 56"><path d="M6 34h44l-6 10H12z"/><path d="M14 34V24h12v10M26 34V20h14v14"/><path d="M4 50c4 0 6-2 8-2s4 2 8 2 6-2 8-2 4 2 8 2 6-2 8-2 4 2 8 2"/></svg>Море</div>
+   <div class="m3"><svg viewBox="0 0 56 56"><rect x="14" y="8" width="28" height="32" rx="6"/><path d="M14 24h28M20 46l-4 6M36 46l4 6M18 40l-2 6h24l-2-6"/><circle cx="21" cy="33" r="2"/><circle cx="35" cy="33" r="2"/></svg>Ж/д</div>
+   <div class="m4"><svg viewBox="0 0 56 56"><path d="M4 16h30v24H4zM34 24h10l8 8v8H34z"/><circle cx="14" cy="42" r="4"/><circle cx="42" cy="42" r="4"/></svg>Авто</div>
+  </div>
+  <div class="cta"><a class="btn" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Бесплатная консультация — напишите «логист» <i>→</i></a></div>
+ </div>
+</section>
 
 <footer>
- <div class="wrap fgrid">
-  <div><a class="logo" href="#top"><i></i>NetGeo</a><p style="margin-top:12px;color:var(--ink)">Обучение профессии логиста ВЭД<br>с наставником</p><p style="margin-top:30px">© 2026 Гоша</p></div>
-  <div><h5>Обучение</h5><a href="#start">Как начать</a><a href="#prices">Форматы и цены</a><a href="#faq">Вопросы</a></div>
-  <div><h5>Связь</h5><a href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Личка в Telegram</a><a href="https://t.me/NetGeo_W" target="_blank" rel="noopener">Канал NetGeo</a></div>
+ <div class="wrap fg">
+  <div><a class="logo" href="#top">NetGeo</a><p style="margin-top:10px">Обучение профессии логиста ВЭД · © 2026 Гоша</p></div>
+  <div><a href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Личка в Telegram</a><a href="https://t.me/NetGeo_W" target="_blank" rel="noopener">Канал NetGeo</a></div>
  </div>
 </footer>
 
-<div class="sticky"><a href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Бесплатная консультация</a></div>
+<div class="sticky"><a class="btn" href="https://t.me/NetGeo_V" target="_blank" rel="noopener">Бесплатная консультация <i>→</i></a></div>
 </body>
 </html>
